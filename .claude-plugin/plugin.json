@@ -1,0 +1,14 @@
+{
+  "name": "markdown-to-pdf",
+  "displayName": "Markdown to PDF",
+  "version": "0.1.0",
+  "description": "Convert local Markdown into polished PDFs with tables, code, images, and page numbers, without rewriting the content.",
+  "author": {
+    "name": "Jayaann"
+  },
+  "homepage": "https://github.com/jayaann/markdown-to-pdf-plugin#readme",
+  "repository": "https://github.com/jayaann/markdown-to-pdf-plugin",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": ["markdown", "pdf", "documents", "conversion"]
+}

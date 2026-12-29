@@ -1,0 +1,14 @@
+{
+  "name": "jayaann-document-tools",
+  "description": "Free local document tools for readable Markdown-to-PDF publishing.",
+  "owner": {
+    "name": "Jayaann"
+  },
+  "plugins": [
+    {
+      "name": "markdown-to-pdf",
+      "source": "./",
+      "description": "Local Markdown-to-PDF conversion with page numbers and readable print styling."
+    }
+  ]
+}

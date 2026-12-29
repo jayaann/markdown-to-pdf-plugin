@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "markdown-to-pdf-plugin"
+version = "0.1.0"
+description = "Local Markdown-to-PDF conversion with a portable Claude plugin."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = [
+    "markdown-it-py>=3.0,<5",
+    "playwright>=1.49,<2",
+]
+
+[project.optional-dependencies]
+test = [
+    "pypdf>=5,<7",
+    "ruff>=0.9,<1",
+]
+
+[project.scripts]
+md-to-pdf = "markdown_pdf.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+markdown_pdf = ["theme.css"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+extend-exclude = ["build", "dist", "*.egg-info"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+"scripts/setup.py" = ["UP036"]
