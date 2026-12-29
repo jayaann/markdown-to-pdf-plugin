@@ -3,8 +3,16 @@
 A free Claude Code plugin and standalone Python converter. Convert one local
 Markdown file into a paginated PDF without rewriting its content.
 
-Install from the public community marketplace below. This plugin has not been
-submitted to or reviewed for Anthropic's official directory.
+There are two separate plugins:
+
+| Plugin | What it provides | Distribution |
+|---|---|---|
+| `markdown-to-pdf` | The Python/Chromium converter described below | GitHub community marketplace; not eligible for unverified directory submission |
+| `jayaann-markdown-pdf` | Instructions that use Claude's existing PDF capabilities, without a bundled renderer | Separate directory-submission candidate; not an approved listing |
+
+The instructions-only variant is in
+[plugins/jayaann-markdown-pdf](plugins/jayaann-markdown-pdf).
+It does not run or install the standalone converter.
 
 ## Requirements
 
@@ -25,6 +33,11 @@ Start a new authenticated Claude Code session, then enter:
 ```text
 /markdown-to-pdf:convert "C:\Documents\My Notes.md"
 ```
+
+For the separate instructions-only guide, install
+`jayaann-markdown-pdf@jayaann-document-tools` instead and use
+`/jayaann-markdown-pdf:convert`. That guide requires PDF capabilities already
+available in the session; it does not supply or install them.
 
 On first use, the skill runs the included setup script if its isolated environment
 is missing. Setup follows your normal tool permissions and needs network access.
@@ -142,7 +155,8 @@ Adjust the path if you set `MARKDOWN_PDF_HOME`. Build a clean plugin archive wit
 
 Verified on Windows ARM64 with Python 3.12.10 and Claude Code 2.1.334:
 
-- All 14 unit/integration tests pass, including actual Chromium PDF rendering.
+- All 17 tests pass: 14 converter tests, including actual Chromium PDF rendering,
+  and three checks of the instructions-only guide's packaging constraints.
 - Ruff lint and formatting checks pass.
 - Strict plugin/marketplace and directory-profile validation pass.
 - An isolated Claude configuration installs the marketplace and discovers the
@@ -154,8 +168,10 @@ Verified on Windows ARM64 with Python 3.12.10 and Claude Code 2.1.334:
 
 Conversational slash-command execution still requires an authenticated Claude
 session. The CLI on the implementation machine was not logged in, so that
-end-to-end check remains pending. The GitHub community marketplace is separate
-from an Anthropic directory submission, which has not been made.
+end-to-end check remains pending. Portal feedback rejects the bundled-code
+variant for an unverified organization even though local validation passed.
+Submit only the instructions-only subfolder if using the unverified route.
+Its eligibility must still be checked in the portal.
 
 See [PUBLISHING.md](PUBLISHING.md) for release and marketplace submission steps.
 Report a problem in [GitHub Issues](https://github.com/jayaann/markdown-to-pdf-plugin/issues).

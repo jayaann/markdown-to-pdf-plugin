@@ -7,6 +7,17 @@ Keep implementation, installation, publication, submission, and directory
 acceptance as separate milestones. A GitHub push is not an official directory
 submission or a tagged GitHub release.
 
+## Choose the right plugin
+
+- The repository-root plugin, `markdown-to-pdf`, keeps the working Python
+  converter available through the community marketplace.
+- The separate `plugins/jayaann-markdown-pdf` plugin is instructions-only.
+  It does not ship, install, fetch, or invoke the standalone converter. PDF
+  creation depends on tools already available in the user's session.
+- The portal rejected the root plugin's executable files for an unverified
+  organization. Local directory-profile validation did not detect that account
+  restriction and is not proof of eligibility.
+
 ## Before a release
 
 1. Run the unit/integration suite, Ruff lint, and Ruff formatting checks.
@@ -16,7 +27,7 @@ submission or a tagged GitHub release.
 
 ```powershell
 claude plugin validate . --strict
-claude plugin validate . --profile directory --strict
+claude plugin validate .\plugins\jayaann-markdown-pdf --profile directory --strict
 ```
 
 5. Test actual installation from a local marketplace using a fresh Claude config
@@ -50,6 +61,24 @@ official directory listing. Do not describe it as either.
 
 ## Submit to Anthropic's directory
 
+Use these source fields for the instructions-only variant:
+
+| Field | Value |
+|---|---|
+| Repository | `jayaann/markdown-to-pdf-plugin` |
+| Plugin path | `plugins/jayaann-markdown-pdf` |
+| Branch | `main` |
+
+Do not submit the repository root from an unverified organization. Do not rename
+scripts into text files or direct the guide to download the converter as a way
+to avoid the restriction.
+
+The instructions-only folder contains only its manifest, icon, README, license,
+and skill guidance. Revalidate that folder in the portal, fix any remaining
+findings, and test actual output in an authenticated session before submitting.
+If the portal will not let you change the folder in an existing submission,
+follow its process for a new repository-folder submission.
+
 Follow the current official requirements rather than assuming this checklist is
 permanent:
 
@@ -59,12 +88,18 @@ permanent:
 - https://claude.ai/directory/manage
 
 The documentation checked on December 28, 2026 requires a paid claude.ai plan for
-submission. Organization roles and verification may affect eligible components.
+submission. Organization roles and verification affect eligible components.
 The directory portal is distinct from the `claude-plugins-official` marketplace.
 
-Before submitting, test dependency setup, browser execution, and output delivery
-on each advertised app. A skill loading on a platform does not prove that the
-renderer can run there. This release targets Claude Code first.
+Before submitting the guide, test PDF capability detection, content preservation,
+page numbers, and output delivery on each advertised app. A skill loading on a
+platform does not prove that the host can create a PDF.
+
+If retaining bundled code for an official listing instead, the organization must
+seek Verified status. The documented route is Submissions, then Help and appeals,
+then Request verified in the developer portal. A paid plan and proven domain are
+required, and approval is decided by Anthropic. This is separate from the
+Verified label on a connector listing.
 
 Record the submission date, review feedback, and accepted/published state. Do not
 mark the project published merely because local validation passed.

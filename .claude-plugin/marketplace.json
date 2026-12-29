@@ -9,6 +9,11 @@
       "name": "markdown-to-pdf",
       "source": "./",
       "description": "Local Markdown-to-PDF conversion with page numbers and readable print styling."
+    },
+    {
+      "name": "jayaann-markdown-pdf",
+      "source": "./plugins/jayaann-markdown-pdf",
+      "description": "Instructions-only Markdown PDF guide using existing document capabilities; no bundled renderer or installation."
     }
   ]
 }

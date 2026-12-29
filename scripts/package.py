@@ -19,6 +19,7 @@ def main() -> int:
             "src",
             "scripts",
             "skills",
+            "plugins",
             "examples",
             "tests",
             "pyproject.toml",
