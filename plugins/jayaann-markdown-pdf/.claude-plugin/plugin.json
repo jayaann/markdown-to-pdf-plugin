@@ -1,10 +1,10 @@
 {
   "name": "jayaann-markdown-pdf",
-  "displayName": "Jayaann Markdown PDF Guide",
-  "version": "0.1.1",
-  "description": "Guide Claude in turning supplied Markdown into a readable, numbered PDF using PDF capabilities already available in the session. No bundled converter or dependency installation.",
+  "displayName": "Markdown Print Guide",
+  "version": "0.1.2",
+  "description": "Turn Markdown notes and documentation into readable PDFs without rewriting. Guides Claude to preserve tables, code, and page numbers using existing PDF tools; no bundled renderer.",
   "author": {
-    "name": "Jayaann"
+    "name": "Jayalakshmi Annamalai"
   },
   "homepage": "https://github.com/jayaann/markdown-to-pdf-plugin/tree/main/plugins/jayaann-markdown-pdf",
   "repository": "https://github.com/jayaann/markdown-to-pdf-plugin",

@@ -1,10 +1,11 @@
-# Privacy Notice: Jayaann Markdown PDF Guide
+# Privacy Notice: Markdown Print Guide
 
 Effective date: December 28, 2026.
 
 ## Scope
 
-This notice describes the instructions-only Jayaann Markdown PDF Guide plugin.
+This notice describes the instructions-only Markdown Print Guide plugin,
+identified as `jayaann-markdown-pdf`.
 It does not describe the separate standalone converter in this repository.
 The guide uses document capabilities already available in the user's Claude
 session; it includes no processing server, renderer, or dependency installer.

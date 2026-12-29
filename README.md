@@ -8,7 +8,7 @@ There are two separate plugins:
 | Plugin | What it provides | Distribution |
 |---|---|---|
 | `markdown-to-pdf` | The Python/Chromium converter described below | GitHub community marketplace; not eligible for unverified directory submission |
-| `jayaann-markdown-pdf` | Instructions that use Claude's existing PDF capabilities, without a bundled renderer | Separate directory-submission candidate; not an approved listing |
+| `jayaann-markdown-pdf` (Markdown Print Guide) | Instructions that use Claude's existing PDF capabilities, without a bundled renderer | Separate directory-submission candidate; not an approved listing |
 
 The instructions-only variant is in
 [plugins/jayaann-markdown-pdf](plugins/jayaann-markdown-pdf).
