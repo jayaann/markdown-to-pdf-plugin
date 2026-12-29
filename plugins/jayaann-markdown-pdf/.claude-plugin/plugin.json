@@ -1,13 +1,14 @@
 {
   "name": "jayaann-markdown-pdf",
   "displayName": "Jayaann Markdown PDF Guide",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Guide Claude in turning supplied Markdown into a readable, numbered PDF using PDF capabilities already available in the session. No bundled converter or dependency installation.",
   "author": {
     "name": "Jayaann"
   },
   "homepage": "https://github.com/jayaann/markdown-to-pdf-plugin/tree/main/plugins/jayaann-markdown-pdf",
   "repository": "https://github.com/jayaann/markdown-to-pdf-plugin",
+  "privacyPolicyUrl": "https://github.com/jayaann/markdown-to-pdf-plugin/blob/main/plugins/jayaann-markdown-pdf/PRIVACY.md",
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
   "keywords": ["markdown", "pdf", "documents", "formatting", "skills"]

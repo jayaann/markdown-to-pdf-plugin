@@ -5,7 +5,7 @@ readable PDF using document capabilities already available in the session.
 It preserves the source wording and structure, asks for visible page numbers,
 and checks the result before reporting success.
 
-This plugin contains guidance, metadata, a license, and an icon. It does not
+This plugin contains guidance, metadata, a privacy notice, a license, and an icon. It does not
 include a renderer, executable scripts, dependency lists, installation steps,
 or a service that processes documents. It is a directory-submission candidate,
 not an approved Anthropic listing.
@@ -48,6 +48,9 @@ dependencies, or direct documents to an external conversion service. Claude and
 its selected document tools still handle input and output under their own data
 and retention policies. This is not a guarantee of fully local processing.
 The output is delivered through the current session's normal file mechanism.
+
+[Privacy](https://github.com/jayaann/markdown-to-pdf-plugin/blob/main/plugins/jayaann-markdown-pdf/PRIVACY.md)
+explains document access, PDF output, processing, and retention.
 
 ## Availability
 
